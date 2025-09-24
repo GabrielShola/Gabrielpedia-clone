@@ -1,0 +1,385 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+
+ .wiki {
+    /* place-items: center;
+    display: grid; */
+    /* background-color: yellow;
+    height: 50vh;
+    width: 50vw; */
+    position: absolute;
+    top: 200px;
+    left: 550px;
+    margin-top: 20px;
+    
+    
+
+}
+.text {
+   position: absolute;
+   top: 70px;
+   left: 560px;
+
+}
+.text h2{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 25px;
+    font-weight: 200;
+   
+   
+ 
+}
+.text h2 span{
+    font-size: 40px;
+}
+.text p {
+    margin-bottom: 50px;
+    margin-top: 5px;
+    text-align: center;
+    font-size: 10px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: 400;
+
+}
+
+#english{
+    position: absolute;
+    top: 160px;
+    left: 454px;
+   line-height: 22px;
+   text-align: center;
+   font-family: sans-serif;
+   
+
+   
+}
+#english a {
+    text-decoration: none;
+    color: #3366CC;
+    font-weight: 600;
+    
+  
+}
+
+#english:hover{
+    background-color: rgb(206, 204, 204);
+    padding: 5px;
+}
+#english a:hover{
+    text-decoration: underline;
+}
+#pyccknn {
+    position: absolute;
+    top: 222px;
+    left: 388px;
+   line-height: 22px;
+   text-align: center;
+   font-family: sans-serif;
+   
+
+}
+#pyccknn a {
+    text-decoration: none;
+    color: #3366CC;
+    font-weight: 600;
+    
+  
+}
+#pyccknn:hover{
+    background-color: rgb(206, 204, 204);
+    padding: 5px;
+}
+#pyccknn a:hover{
+    text-decoration: underline;
+}
+
+#francais{
+    position: absolute;
+    top: 286px;
+    left: 373px;
+   line-height: 22px;
+   text-align: center;
+   font-family: sans-serif;
+   
+
+   
+}
+#francais a {
+    text-decoration: none;
+    color: #3366CC;
+    font-weight: 600;
+    
+  
+}
+
+#francais:hover{
+    background-color: rgb(206, 204, 204);
+    padding: 5px;
+}
+#francais a:hover{
+    text-decoration: underline;
+}
+
+#china{
+    position: absolute;
+    top: 354px;
+    left: 392px;
+   line-height: 22px;
+   text-align: center;
+   font-family: sans-serif;
+   
+
+   
+}
+#china a {
+    text-decoration: none;
+    color: #3366CC;
+    font-weight: 600;
+    
+  
+}
+
+#china:hover{
+    background-color: rgb(206, 204, 204);
+    padding: 5px;
+}
+#china a:hover{
+    text-decoration: underline;
+}
+
+#polski{
+    position: absolute;
+    top: 420px;
+    left: 460px;
+   line-height: 22px;
+   text-align: center;
+   font-family: sans-serif;
+   
+
+   
+}
+#polski a {
+    text-decoration: none;
+    color: #3366CC;
+    font-weight: 600;
+    
+  
+}
+
+#polski:hover{
+    background-color: rgb(206, 204, 204);
+    padding: 5px;
+}
+#polski a:hover{
+    text-decoration: underline;
+}
+
+#korea{
+    position: absolute;
+    top: 160px;
+    left: 710px;
+   line-height: 22px;
+   text-align: center;
+   font-family: sans-serif;
+   
+
+   
+}
+#korea a {
+    text-decoration: none;
+    color: #3366CC;
+    font-weight: 600;
+    
+  
+}
+
+#korea:hover{
+    background-color: rgb(206, 204, 204);
+    padding: 5px;
+}
+#korea a:hover{
+    text-decoration: underline;
+}
+
+#deutsh {
+    position: absolute;
+    top: 222px;
+    left: 780px;
+   line-height: 22px;
+   text-align: center;
+   font-family: sans-serif;
+   
+
+}
+#deutsh a {
+    text-decoration: none;
+    color: #3366CC;
+    font-weight: 600;
+    
+  
+}
+#deutsh:hover{
+    background-color: rgb(206, 204, 204);
+    padding: 5px;
+}
+#deutsh a:hover{
+    text-decoration: underline;
+}
+
+#espanol{
+    position: absolute;
+    top: 286px;
+    left: 806px;
+   line-height: 22px;
+   text-align: center;
+   font-family: sans-serif;
+   
+
+   
+}
+#espanol a {
+    text-decoration: none;
+    color: #3366CC;
+    font-weight: 600;
+    
+  
+}
+
+#espanol:hover{
+    background-color: rgb(206, 204, 204);
+    padding: 5px;
+}
+#espanol a:hover{
+    text-decoration: underline;
+}
+
+#italiano{
+    position: absolute;
+    top: 354px;
+    left: 780px;
+   line-height: 22px;
+   text-align: center;
+   font-family: sans-serif;
+   
+
+   
+}
+#italiano a {
+    text-decoration: none;
+    color: #3366CC;
+    font-weight: 600;
+    
+  
+}
+
+#italiano:hover{
+    background-color: rgb(206, 204, 204);
+    padding: 5px;
+}
+#italiano a:hover{
+    text-decoration: underline;
+}
+
+#portugese{
+    position: absolute;
+    top: 420px;
+    left: 720px;
+   line-height: 22px;
+   text-align: center;
+   font-family: sans-serif;
+   
+
+   
+}
+#portugese a {
+    text-decoration: none;
+    color: #3366CC;
+    font-weight: 600;
+    
+  
+}
+
+#portugese:hover{
+    background-color: rgb(206, 204, 204);
+    padding: 5px;
+}
+#portugese a:hover{
+    text-decoration: underline;
+}
+.form {
+    position: absolute;
+    top: 500px;
+    left: 400px;
+    
+}
+.form input{
+    width: 500px;
+    height: 40px;
+}
+.under {
+    display: flex;
+    position: absolute;
+    top: 600px;
+}
+.under .left{
+    padding: 40px;
+    line-height: 25px;
+}
+.under .left p{
+    padding: 30px ;
+}
+.under .left .inner {
+    background-color: rgb(224, 227, 227);
+    padding-top: 20px;
+   
+   
+}
+.under .left .inner a {
+    color: blue;
+    font-weight: 800;
+    padding: 30px;
+    
+   
+   
+}
+/* .under .left .inner p {
+    margin-top:px;
+
+} */
+
+.under .grid-collections{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    /* background-color: green; */
+    gap: 10px;
+
+}
+.under .grid-collections .grid-items{
+    height: 14vh;
+    width: 20vw;
+    /* background-color: red; */
+    cursor: pointer;
+    padding-top: 10px ;
+    padding-bottom: 10px;
+  
+}
+.under .grid-collections .grid-items:hover{
+    background-color: rgb(228, 224, 224);
+}
+.under .grid-collections .grid-items a{
+    
+   line-height: 25px;
+ padding-left: 50px;
+ 
+}
+.under .grid-collections .grid-items p
+{
+    line-height: 25px;
+    padding-left: 50px;
+
+}
+
